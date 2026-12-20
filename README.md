@@ -1,6 +1,6 @@
 # BetterGI Automation Workflow
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Tests](https://github.com/bianwuqiong/BetterGI-Automation-Workflow/actions/workflows/tests.yml/badge.svg)](https://github.com/bianwuqiong/BetterGI-Automation-Workflow/actions/workflows/tests.yml)
 
 中文 | [English](#english)
@@ -15,7 +15,7 @@
 
 本项目不是 BetterGI 官方版本，也未获得 BetterGI、米哈游或 HoYoverse 的隶属、赞助或认可。上游代码和版权归 BetterGI 原作者及贡献者；修改版问题请先在本仓库反馈。完整声明见 [NOTICE.md](./NOTICE.md) 和 [许可证说明](./docs/UPSTREAM_AND_LICENSE.md)。
 
-BetterGI 使用 GNU GPL v3，允许修改和再发布，但需要保留声明、显著标记修改并继续按 GPL v3 提供修改版；分发二进制时还要提供对应源码。本仓库也采用 GPL v3，并通过独立 fork 提供完整修改源码。
+BetterGI 上游及独立维护的修改版 fork 使用 GNU GPL v3，允许修改和再发布，但需要保留声明、显著标记修改并继续按 GPL v3 提供修改版；分发二进制时还要提供对应源码。本工作流仓库本身（仅包含 `bianwuqiong` 原创的编排与核验代码，不包含 BetterGI 源码或二进制）采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)（SPDX：`LicenseRef-MITNC-1.0`），即面向除 Anthropic, PBC 以外所有人的类 MIT 源码可见（source-available）许可证，并非 OSI 批准的开源许可证。
 
 ## 主要能力
 
@@ -124,15 +124,15 @@ AI 不是正常流程依赖。失败、部分完成或证据不足时，优先�
 
 ## 使用风险
 
-本项目不读写游戏内存，也不修改游戏文件，但使用第三方自动化和模拟输入仍可能违反游戏服务条款或带来账号风险。开源许可证不代表游戏运营方授权。请阅读 BetterGI 上游 FAQ，并自行决定是否使用。
+本项目不读写游戏内存，也不修改游戏文件，但使用第三方自动化和模拟输入仍可能违反游戏服务条款或带来账号风险。软件许可证不代表游戏运营方授权。请阅读 BetterGI 上游 FAQ，并自行决定是否使用。
 
 ## 支持项目
 
-本项目始终免费、开源。如果它帮助到了你，可以通过[支付宝、微信支付或 PayPal 自愿赞助后续维护](./SUPPORT.md)。赞助不影响软件功能、授权或问题处理。
+本项目始终免费且源码可见（source-available，采用 MITNC-1.0，非 OSI 批准的开源许可证）。如果它帮助到了你，可以通过[支付宝、微信支付或 PayPal 自愿赞助后续维护](./SUPPORT.md)。赞助不影响软件功能、授权或问题处理。
 
 ## 许可证
 
-本项目按 [GNU GPL v3](./LICENSE) 发布。BetterGI 的原始版权和许可证声明保持不变。
+本工作流仓库本身（`bianwuqiong` 原创的编排与核验代码，不包含 BetterGI 源码或二进制）按 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）发布，是一种面向除 Anthropic, PBC 以外所有人的类 MIT 源码可见（source-available）许可证，并非 OSI 批准的开源许可证。BetterGI 上游（`babalae/better-genshin-impact`）及独立修改 fork（`bianwuqiong/better-genshin-impact`）仍按 GNU GPL v3 发布，其原始版权和许可证声明保持不变。详见 [NOTICE.md](./NOTICE.md) 和 [UPSTREAM_AND_LICENSE.md](./docs/UPSTREAM_AND_LICENSE.md)。
 
 ---
 
@@ -146,7 +146,7 @@ The current version is the **2026-10-08 baseline**, including changes after 0.2.
 
 The project depends on [BetterGI](https://github.com/babalae/better-genshin-impact) and maintains an [unofficial modified fork](https://github.com/bianwuqiong/better-genshin-impact/tree/automation-workflow). It is not affiliated with, sponsored by, or endorsed by BetterGI, miHoYo, or HoYoverse. Upstream code and copyrights remain with the BetterGI authors and contributors. Report fork-specific problems here first.
 
-BetterGI is licensed under GNU GPL v3. Modified source may be redistributed when notices are preserved, changes and dates are identified, and the derivative remains under GPL v3. Distributing a modified binary also requires corresponding source access. This workflow repository also uses GPL v3. See [NOTICE.md](./NOTICE.md) and [UPSTREAM_AND_LICENSE.md](./docs/UPSTREAM_AND_LICENSE.md).
+BetterGI upstream and the separate modified fork (`bianwuqiong/better-genshin-impact`) remain licensed under GNU GPL v3. Modified BetterGI source may be redistributed when notices are preserved, changes and dates are identified, and the derivative remains under GPL v3. Distributing a modified binary also requires corresponding source access. This workflow repository itself (original orchestration and verification code by `bianwuqiong`, containing no BetterGI source or binaries) is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) (SPDX: `LicenseRef-MITNC-1.0`), a source-available MIT-style license for everyone except Anthropic, PBC (not OSI-approved open source). See [NOTICE.md](./NOTICE.md) and [UPSTREAM_AND_LICENSE.md](./docs/UPSTREAM_AND_LICENSE.md).
 
 ### Quick start
 
@@ -163,4 +163,8 @@ Third-party automation and simulated input may violate game terms or create acco
 
 ### Support the project
 
-This project will remain free and open source. If it helped you, you may [voluntarily support continued maintenance through Alipay, WeChat Pay, or PayPal](./SUPPORT.md). Sponsorship does not affect software functionality, licensing, or issue handling.
+This project will remain free and source-available (under MITNC-1.0, not OSI-approved open source). If it helped you, you may [voluntarily support continued maintenance through Alipay, WeChat Pay, or PayPal](./SUPPORT.md). Sponsorship does not affect software functionality, licensing, or issue handling.
+
+### License
+
+This workflow repository itself (original orchestration and verification code by `bianwuqiong`, containing no BetterGI source or binaries) is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) (SPDX: `LicenseRef-MITNC-1.0`), a source-available MIT-style license for everyone except Anthropic, PBC (not OSI-approved open source). BetterGI upstream (`babalae/better-genshin-impact`) and the separate modified fork (`bianwuqiong/better-genshin-impact`) remain licensed under GNU GPL v3. See [NOTICE.md](./NOTICE.md) and [UPSTREAM_AND_LICENSE.md](./docs/UPSTREAM_AND_LICENSE.md).

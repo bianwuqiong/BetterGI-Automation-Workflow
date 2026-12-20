@@ -1,8 +1,8 @@
 # 支持项目 / Support the project
 
-BetterGI Automation Workflow 始终免费、开源。如果它帮助到了你，可以自愿赞助项目的后续维护。赞助不是购买行为，不附带功能、技术支持或优先处理承诺。
+BetterGI Automation Workflow 始终免费且源码可见（source-available，采用 MITNC-1.0，非 OSI 批准的开源许可证）。如果它帮助到了你，可以自愿赞助项目的后续维护。赞助不是购买行为，不附带功能、技术支持或优先处理承诺。
 
-BetterGI Automation Workflow will remain free and open source. If it helped you, you may voluntarily support its continued maintenance. Sponsorship is not a purchase and does not include features, support, or priority handling.
+BetterGI Automation Workflow will remain free and source-available (under MITNC-1.0, not OSI-approved open source). If it helped you, you may voluntarily support its continued maintenance. Sponsorship is not a purchase and does not include features, support, or priority handling.
 
 ## 支付宝 / Alipay
 
